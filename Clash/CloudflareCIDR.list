@@ -1025,6 +1025,7 @@ IP-CIDR,188.114.102.0/23,no-resolve
 IP-CIDR,188.114.106.0/23,no-resolve
 IP-CIDR,188.114.108.0/24,no-resolve
 IP-CIDR,188.114.111.0/24,no-resolve
+IP-CIDR,189.31.213.0/24,no-resolve
 IP-CIDR,190.93.240.0/20,no-resolve
 IP-CIDR,191.101.212.0/22,no-resolve
 IP-CIDR,191.101.219.0/24,no-resolve
