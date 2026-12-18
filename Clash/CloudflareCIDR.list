@@ -1,3 +1,24 @@
+# AS203898 (CLOUDFLARENET-UK)
+# Cloudflare Inc
+#
+IP-CIDR,185.122.0.0/24,no-resolve
+# AS202623 (CLOUDFLARENET-CORE)
+# Cloudflare Inc
+#
+IP-CIDR,104.23.32.0/19,no-resolve
+IP-CIDR,104.23.64.0/19,no-resolve
+IP-CIDR,141.101.64.0/24,no-resolve
+IP-CIDR,141.101.91.0/24,no-resolve
+IP-CIDR,162.159.83.0/24,no-resolve
+IP-CIDR,172.71.32.0/19,no-resolve
+IP-CIDR,172.71.64.0/20,no-resolve
+IP-CIDR,198.41.143.0/24,no-resolve
+IP-CIDR,198.41.150.0/24,no-resolve
+IP-CIDR,198.41.245.0/24,no-resolve
+IP-CIDR,198.41.252.0/23,no-resolve
+# AS139242 (CSL-AS-AP)
+# Cloudflare Sydney LLC
+#
 # AS132892 (CLOUDFLARE)
 # Cloudflare Inc.
 #
@@ -16,8 +37,8 @@ IP-CIDR,198.41.245.0/24,no-resolve
 IP-CIDR,198.41.246.0/23,no-resolve
 IP-CIDR,198.41.248.0/22,no-resolve
 IP-CIDR,198.41.255.0/24,no-resolve
-# AS139242 (CSL-AS-AP)
-# Cloudflare Sydney LLC
+# AS149648 (IRINN-AWSPL-AS-IN)
+# ARJUN WIRELESS SOLUTIONS PRIVATE LIMITED
 #
 # AS13335 (CLOUDFLARENET)
 # Cloudflare Inc.
@@ -378,7 +399,7 @@ IP-CIDR,104.23.128.0/22,no-resolve
 IP-CIDR,104.23.132.0/23,no-resolve
 IP-CIDR,104.23.135.0/24,no-resolve
 IP-CIDR,104.23.136.0/24,no-resolve
-IP-CIDR,104.23.140.0/22,no-resolve
+IP-CIDR,104.23.140.0/23,no-resolve
 IP-CIDR,104.23.145.0/24,no-resolve
 IP-CIDR,104.23.146.0/23,no-resolve
 IP-CIDR,104.23.160.0/22,no-resolve
@@ -669,9 +690,7 @@ IP-CIDR,172.64.112.0/20,no-resolve
 IP-CIDR,172.64.144.0/20,no-resolve
 IP-CIDR,172.64.176.0/24,no-resolve
 IP-CIDR,172.64.178.0/23,no-resolve
-IP-CIDR,172.64.184.0/22,no-resolve
-IP-CIDR,172.64.188.0/23,no-resolve
-IP-CIDR,172.64.190.0/24,no-resolve
+IP-CIDR,172.64.184.0/21,no-resolve
 IP-CIDR,172.64.192.0/22,no-resolve
 IP-CIDR,172.64.197.0/24,no-resolve
 IP-CIDR,172.64.198.0/23,no-resolve
@@ -820,7 +839,6 @@ IP-CIDR,172.69.148.0/22,no-resolve
 IP-CIDR,172.69.152.0/24,no-resolve
 IP-CIDR,172.69.154.0/23,no-resolve
 IP-CIDR,172.69.156.0/24,no-resolve
-IP-CIDR,172.69.158.0/24,no-resolve
 IP-CIDR,172.69.162.0/24,no-resolve
 IP-CIDR,172.69.164.0/23,no-resolve
 IP-CIDR,172.69.166.0/24,no-resolve
@@ -864,13 +882,11 @@ IP-CIDR,172.70.94.0/24,no-resolve
 IP-CIDR,172.70.100.0/23,no-resolve
 IP-CIDR,172.70.103.0/24,no-resolve
 IP-CIDR,172.70.105.0/24,no-resolve
-IP-CIDR,172.70.107.0/24,no-resolve
 IP-CIDR,172.70.108.0/22,no-resolve
 IP-CIDR,172.70.112.0/22,no-resolve
 IP-CIDR,172.70.120.0/21,no-resolve
 IP-CIDR,172.70.128.0/21,no-resolve
 IP-CIDR,172.70.136.0/23,no-resolve
-IP-CIDR,172.70.139.0/24,no-resolve
 IP-CIDR,172.70.140.0/22,no-resolve
 IP-CIDR,172.70.144.0/22,no-resolve
 IP-CIDR,172.70.149.0/24,no-resolve
@@ -1009,6 +1025,7 @@ IP-CIDR,192.71.82.0/24,no-resolve
 IP-CIDR,192.86.150.0/24,no-resolve
 IP-CIDR,192.103.56.0/24,no-resolve
 IP-CIDR,192.120.41.0/24,no-resolve
+IP-CIDR,192.189.107.0/24,no-resolve
 IP-CIDR,192.190.151.0/24,no-resolve
 IP-CIDR,192.250.58.0/23,no-resolve
 IP-CIDR,193.8.27.0/24,no-resolve
@@ -1032,6 +1049,7 @@ IP-CIDR,194.34.82.0/23,no-resolve
 IP-CIDR,194.34.84.0/22,no-resolve
 IP-CIDR,194.34.88.0/22,no-resolve
 IP-CIDR,194.34.93.0/24,no-resolve
+IP-CIDR,194.50.99.0/24,no-resolve
 IP-CIDR,194.77.211.0/24,no-resolve
 IP-CIDR,194.77.212.0/22,no-resolve
 IP-CIDR,194.77.235.0/24,no-resolve
@@ -1359,25 +1377,4 @@ IP-CIDR,216.205.52.0/24,no-resolve
 IP-CIDR,223.27.176.0/23,no-resolve
 # AS394536 (CLOUDFLARENET-SFO)
 # Cloudflare Inc.
-#
-# AS203898 (CLOUDFLARENET-UK)
-# Cloudflare Inc
-#
-IP-CIDR,185.122.0.0/24,no-resolve
-# AS202623 (CLOUDFLARENET-CORE)
-# Cloudflare Inc
-#
-IP-CIDR,104.23.32.0/19,no-resolve
-IP-CIDR,104.23.64.0/19,no-resolve
-IP-CIDR,141.101.64.0/24,no-resolve
-IP-CIDR,141.101.91.0/24,no-resolve
-IP-CIDR,162.159.83.0/24,no-resolve
-IP-CIDR,172.71.32.0/19,no-resolve
-IP-CIDR,172.71.64.0/20,no-resolve
-IP-CIDR,198.41.143.0/24,no-resolve
-IP-CIDR,198.41.150.0/24,no-resolve
-IP-CIDR,198.41.245.0/24,no-resolve
-IP-CIDR,198.41.252.0/23,no-resolve
-# AS149648 (IRINN-AWSPL-AS-IN)
-# ARJUN WIRELESS SOLUTIONS PRIVATE LIMITED
 #
